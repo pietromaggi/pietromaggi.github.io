@@ -5,9 +5,9 @@ title: Informativa privacy
 
 # Informativa sul trattamento dei dati personali
 
-*Ultimo aggiornamento: 01/08/2026*
+*Ultimo aggiornamento: 01/12/2026*
 
-Questa informativa descrive come vengono trattati i dati personali che raccolgo attraverso la pagina di iscrizione a `pages.pietromaggi.dev`, ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 (GDPR).
+Questa informativa descrive come vengono trattati i dati personali di chi visita il sito `pietromaggi.dev` e di chi si iscrive attraverso la pagina di iscrizione a `pages.pietromaggi.dev`, ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 (GDPR).
 
 ---
 
@@ -38,6 +38,10 @@ Non è stato nominato un Responsabile della Protezione dei Dati (DPO), non essen
 - Data e ora dell'iscrizione, della conferma dell'indirizzo e dell'eventuale consenso alle comunicazioni
 - Se acconsenti a ricevere le comunicazioni: apertura dei messaggi, click sui link contenuti, tipo di dispositivo e client di posta utilizzati
 
+**Dati di navigazione del sito `pietromaggi.dev`**
+
+- Quando visiti il sito, il tuo browser comunica al servizio di hosting (vedi punto 4) i dati tecnici necessari a mostrarti le pagine: indirizzo IP, data e ora della richiesta, pagina richiesta, tipo di browser. Il sito non usa strumenti di statistica e non carica risorse da altri siti.
+
 Non raccolgo categorie particolari di dati (art. 9 GDPR) e ti invito a non comunicarmene.
 
 ---
@@ -64,11 +68,21 @@ Questo trattamento è necessario: senza il tuo indirizzo email non posso inviart
 
 **Base giuridica:** il medesimo consenso di cui al punto b). Revocando il consenso cessa anche questo trattamento.
 
+### d) Rendere disponibile il sito
+
+**Finalità:** mostrarti le pagine del sito e proteggerlo da abusi e attacchi informatici.
+
+**Base giuridica:** il mio legittimo interesse a pubblicare il sito e a mantenerlo sicuro (art. 6.1.f GDPR).
+
 Non svolgo attività di profilazione individuale né processi decisionali automatizzati che producano effetti giuridici nei tuoi confronti.
 
 ---
 
 ## 4. Chi tratta i dati per mio conto
+
+Per ospitare il sito `pietromaggi.dev` utilizzo:
+
+**GitHub** (GitHub, Inc.), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Stati Uniti — fornitore del servizio di hosting GitHub Pages, che riceve i dati di navigazione indicati al punto 2 e registra l'indirizzo IP dei visitatori per finalità di sicurezza. Informativa del fornitore: `https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement`
 
 Per gestire la lista di iscritti e l'invio delle email utilizzo:
 
@@ -80,9 +94,11 @@ I tuoi dati non sono comunicati ad altri soggetti, né diffusi, né venduti o ce
 
 ## 5. Trasferimento dei dati al di fuori dell'Unione Europea
 
-I dati sono conservati e trattati negli Stati Uniti, presso l'infrastruttura del fornitore indicato al punto 4.
+I dati sono conservati e trattati negli Stati Uniti, presso l'infrastruttura dei fornitori indicati al punto 4.
 
-Il trasferimento avviene in presenza di garanzie adeguate ai sensi del Capo V del GDPR, e in particolare sulla base delle Clausole Contrattuali Standard approvate dalla Commissione europea, incluse nell'accordo sul trattamento dei dati del fornitore (`https://kit.com/dpa`), e della certificazione del fornitore al EU-U.S. Data Privacy Framework, verificabile su `https://www.dataprivacyframework.gov/list`.
+Per Kit, il trasferimento avviene in presenza di garanzie adeguate ai sensi del Capo V del GDPR, e in particolare sulla base delle Clausole Contrattuali Standard approvate dalla Commissione europea, incluse nell'accordo sul trattamento dei dati del fornitore (`https://kit.com/dpa`), e della certificazione del fornitore al EU-U.S. Data Privacy Framework, verificabile su `https://www.dataprivacyframework.gov/list`.
+
+Per GitHub, il trasferimento avviene sulla base della certificazione del fornitore al EU-U.S. Data Privacy Framework, verificabile allo stesso indirizzo.
 
 Puoi richiedermi copia delle garanzie applicate scrivendo all'indirizzo indicato al punto 1.
 
@@ -94,6 +110,7 @@ Puoi richiedermi copia delle garanzie applicate scrivendo all'indirizzo indicato
 - **Se ti iscrivi e non presti il consenso alle comunicazioni:** conservo l'indirizzo email e la registrazione della scelta per 12 mesi, al solo fine di dimostrare la correttezza del trattamento e di non ricontattarti.
 - **Se presti il consenso:** conservo i dati fino alla revoca del consenso o alla tua disiscrizione, e per i 24 mesi successivi la sola prova della revoca, per poter dimostrare di aver dato seguito alla tua richiesta.
 - **Dati di apertura e click:** conservati dal fornitore per la durata del rapporto e cancellati insieme al profilo dell'iscritto.
+- **Dati di navigazione del sito:** conservati da GitHub nei propri log tecnici per il periodo necessario alle finalità di sicurezza, come indicato nell'informativa del fornitore; io non vi ho accesso.
 
 ---
 
@@ -116,6 +133,8 @@ In qualsiasi momento hai diritto di:
 ---
 
 ## 8. Cookie
+
+Il sito `pietromaggi.dev` non utilizza cookie né altri strumenti di memorizzazione nel tuo browser, e non carica risorse da siti di terze parti.
 
 La pagina di iscrizione è ospitata sulla piattaforma del fornitore indicato al punto 4 e utilizza un cookie di natura tecnica, necessario a registrare l'avvenuta iscrizione ed evitare che il modulo venga riproposto a chi si è già iscritto.
 
