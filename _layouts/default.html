@@ -10,23 +10,32 @@
     {% include head-custom.html %}
   </head>
   <body>
-    <div class="container-lg px-3 my-5 markdown-body">
-      {% if site.title and site.title != page.title %}
-      <h1><a href="{{ "/" | absolute_url }}">{{ site.title }}</a></h1>
-      {% endif %}
-
-      {{ content }}
-
-      {% if site.github.private != true and site.github.license %}
-      <div class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray">
-        This site is open source. {% github_edit_link "Improve this page" %}.
+    <nav class="site-nav">
+      <div class="site-inner">
+        <a class="site-name" href="/">{{ site.title }}</a>
+        <span class="site-links">
+          <a href="/"{% if page.url == "/" %} class="active"{% endif %}>Home</a>
+          <a href="/devlog/"{% if page.url contains "/devlog/" %} class="active"{% endif %}>Dev log</a>
+          <a href="/privacy"{% if page.url contains "/privacy" %} class="active"{% endif %}>Privacy</a>
+        </span>
       </div>
-      {% endif %}
-    </div>
+    </nav>
+
+    <main class="site-inner site-main markdown-body">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-inner">
+        <span>© {{ site.time | date: "%Y" }} {{ site.title }}</span>
+        <a href="/privacy">Informativa privacy</a>
+      </div>
+    </footer>
     <!--
-      Copy of the jekyll-theme-primer layout (pages-themes/primer, _layouts/default.html)
-      without the anchor.js script that the theme loads from cdnjs.cloudflare.com:
-      the site loads nothing from third parties.
+      Based on the jekyll-theme-primer layout (pages-themes/primer, _layouts/default.html):
+      without the anchor.js script that the theme loads from cdnjs.cloudflare.com
+      (the site loads nothing from third parties), plus a top nav and a footer.
+      Styles: assets/css/style.scss.
     -->
   </body>
 </html>

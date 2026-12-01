@@ -13,7 +13,3 @@ lavora davvero: [ricevi la guida gratuita](https://pages.pietromaggi.dev).
 
 Racconto anche, passo dopo passo, come costruisco e porto online un piccolo servizio reale:
 il [BookTrail dev log](/devlog/) (in inglese).
-
----
-
-[Informativa privacy](/privacy)
