@@ -86,7 +86,7 @@ Per ospitare il sito `pietromaggi.dev` utilizzo:
 
 Per gestire la lista di iscritti e l'invio delle email utilizzo:
 
-**Kit** (Kit LLC), 600 1st Ave, Ste 330 PMB 92768, Seattle, WA 98104, Stati Uniti — fornitore della piattaforma di email marketing, che opera come responsabile del trattamento ai sensi dell'art. 28 GDPR sulla base di un accordo sul trattamento dei dati. Informativa del fornitore: `https://kit.com/privacy`
+**Kit** (Kit, Inc.), P.O. Box 761, Boise, ID 83701, Stati Uniti — fornitore della piattaforma di email marketing, che opera come responsabile del trattamento ai sensi dell'art. 28 GDPR sulla base di un accordo sul trattamento dei dati. Informativa del fornitore: `https://kit.com/privacy`
 
 I tuoi dati non sono comunicati ad altri soggetti, né diffusi, né venduti o cessi a terzi per finalità di marketing.
 
