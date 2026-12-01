@@ -13,3 +13,8 @@ lavora davvero: [ricevi la guida gratuita](https://pages.pietromaggi.dev).
 
 Racconto anche, passo dopo passo, come costruisco e porto online un servizio reale:
 il [BookTrail dev log](/devlog/) (in inglese).
+
+## Contatti
+
+Pietro Maggi<br>
+e-mail: [pietro.maggi@gmail.com](mailto:pietro.maggi@gmail.com)
