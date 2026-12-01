@@ -40,7 +40,12 @@ Non è stato nominato un Responsabile della Protezione dei Dati (DPO), non essen
 
 **Dati di navigazione del sito `pietromaggi.dev`**
 
-- Quando visiti il sito, il tuo browser comunica al servizio di hosting (vedi punto 4) i dati tecnici necessari a mostrarti le pagine: indirizzo IP, data e ora della richiesta, pagina richiesta, tipo di browser. Il sito non usa strumenti di statistica e non carica risorse da altri siti.
+- Quando visiti il sito, il tuo browser comunica al servizio di hosting (vedi punto 4) i dati tecnici necessari a mostrarti le pagine: indirizzo IP, data e ora della richiesta, pagina richiesta, tipo di browser. Il sito non usa strumenti di statistica e non carica risorse da altri siti, salvo i commenti descritti qui sotto, che si caricano solo su tua richiesta.
+
+**Commenti al dev log**
+
+- Solo se clicchi "Mostra i commenti" / "Show comments": il tuo browser si collega a giscus.app e a GitHub, che ricevono il tuo indirizzo IP e l'indirizzo della pagina.
+- Se scegli di commentare: accedi con il tuo account GitHub, e il commento (con il tuo nome utente GitHub e l'immagine del profilo) viene pubblicato come discussione pubblica nel repository GitHub di questo sito.
 
 Non raccolgo categorie particolari di dati (art. 9 GDPR) e ti invito a non comunicarmene.
 
@@ -74,6 +79,12 @@ Questo trattamento è necessario: senza il tuo indirizzo email non posso inviart
 
 **Base giuridica:** il mio legittimo interesse a pubblicare il sito e a mantenerlo sicuro (art. 6.1.f GDPR).
 
+### e) Permetterti di leggere e scrivere commenti
+
+**Finalità:** mostrare i commenti al dev log e permetterti di pubblicarne di nuovi.
+
+**Base giuridica:** la tua richiesta, espressa cliccando il pulsante che carica i commenti e, se commenti, l'accesso con il tuo account GitHub (art. 6.1.b GDPR). Il tuo account GitHub è regolato dai termini e dall'informativa di GitHub, che per quei dati opera come titolare autonomo.
+
 Non svolgo attività di profilazione individuale né processi decisionali automatizzati che producano effetti giuridici nei tuoi confronti.
 
 ---
@@ -83,6 +94,10 @@ Non svolgo attività di profilazione individuale né processi decisionali automa
 Per ospitare il sito `pietromaggi.dev` utilizzo:
 
 **GitHub** (GitHub, Inc.), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, Stati Uniti — fornitore del servizio di hosting GitHub Pages, che riceve i dati di navigazione indicati al punto 2 e registra l'indirizzo IP dei visitatori per finalità di sicurezza. Informativa del fornitore: `https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement`
+
+GitHub ospita anche i commenti al dev log, salvati come GitHub Discussions nel repository del sito.
+
+Per mostrare i commenti nelle pagine utilizzo **giscus** (`https://giscus.app`), un progetto open source che collega le pagine alle GitHub Discussions. giscus.app si carica solo se clicchi il pulsante dei commenti; secondo quanto dichiara il progetto, non traccia i visitatori e non usa cookie.
 
 Per gestire la lista di iscritti e l'invio delle email utilizzo:
 
@@ -135,6 +150,10 @@ In qualsiasi momento hai diritto di:
 ## 8. Cookie
 
 Il sito `pietromaggi.dev` non utilizza cookie né altri strumenti di memorizzazione nel tuo browser, e non carica risorse da siti di terze parti.
+
+Fanno eccezione i commenti al dev log, che si caricano solo se clicchi il pulsante "Mostra i commenti" / "Show comments". Se poi accedi con GitHub per commentare, giscus salva nel tuo browser (local storage) un identificativo di sessione, necessario a mantenerti collegato: è uno strumento tecnico, usato solo per il servizio che hai richiesto, e non richiede consenso. Puoi cancellarlo con il pulsante di uscita di giscus o dalle impostazioni del browser.
+
+**Commenti pubblicati.** I commenti sono pubblici e restano su GitHub finché non li cancelli tu (da GitHub) o non li rimuovo io. Per farne rimuovere uno scrivi all'indirizzo indicato al punto 1.
 
 La pagina di iscrizione è ospitata sulla piattaforma del fornitore indicato al punto 4 e utilizza un cookie di natura tecnica, necessario a registrare l'avvenuta iscrizione ed evitare che il modulo venga riproposto a chi si è già iscritto.
 

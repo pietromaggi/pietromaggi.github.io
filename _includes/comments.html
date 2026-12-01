@@ -1,0 +1,47 @@
+<!--
+  Comments with giscus (GitHub Discussions), loaded only on request:
+  nothing is requested from giscus.app or GitHub until the reader clicks the button.
+  See the "Commenti" section of the privacy notice.
+-->
+{% assign comments_lang = page.lang | default: site.lang | default: "en" %}
+<section id="comments" class="border-top border-gray-light mt-5 pt-3">
+  {% if comments_lang == "it" %}
+  <h2>Commenti</h2>
+  <p class="text-gray">
+    I commenti sono gestiti da <a href="https://giscus.app">giscus</a> e salvati come discussioni pubbliche su GitHub:
+    per commentare serve un account GitHub. Cliccando il pulsante il tuo browser si collega a giscus.app e GitHub
+    (vedi l'<a href="/privacy">informativa privacy</a>).
+  </p>
+  <button type="button" class="btn" id="load-comments">Mostra i commenti</button>
+  {% else %}
+  <h2>Comments</h2>
+  <p class="text-gray">
+    Comments are powered by <a href="https://giscus.app">giscus</a> and stored as public GitHub Discussions:
+    you need a GitHub account to comment. Clicking the button connects your browser to giscus.app and GitHub
+    (see the <a href="/privacy">privacy notice</a>, in Italian).
+  </p>
+  <button type="button" class="btn" id="load-comments">Show comments</button>
+  {% endif %}
+  <div id="giscus-container"></div>
+</section>
+<script>
+  document.getElementById('load-comments').addEventListener('click', function () {
+    var s = document.createElement('script');
+    s.src = 'https://giscus.app/client.js';
+    s.setAttribute('data-repo', 'pietromaggi/pietromaggi.github.io');
+    s.setAttribute('data-repo-id', 'R_kgDOTqg3Fg');
+    s.setAttribute('data-category', 'Dev log comments');
+    s.setAttribute('data-category-id', 'DIC_kwDOTqg3Fs4DMaKG');
+    s.setAttribute('data-mapping', 'pathname');
+    s.setAttribute('data-strict', '1');
+    s.setAttribute('data-reactions-enabled', '1');
+    s.setAttribute('data-emit-metadata', '0');
+    s.setAttribute('data-input-position', 'bottom');
+    s.setAttribute('data-theme', 'light');
+    s.setAttribute('data-lang', '{{ comments_lang }}');
+    s.setAttribute('crossorigin', 'anonymous');
+    s.async = true;
+    document.getElementById('giscus-container').appendChild(s);
+    this.remove();
+  });
+</script>
