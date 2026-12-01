@@ -2,6 +2,7 @@
 layout: devlog
 title: "Episode 1 – The book that leaves home"
 lang: en
+permalink: /devlog/en/ep01-the-book-that-leaves-home/
 description: "BookTrail dev log: how a one-line goal became an MVP, and what stayed out."
 ---
 
