@@ -1,41 +1,94 @@
-<!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: "en-US" }}">
-  <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
 
-{% seo %}
-    <link rel="stylesheet" href="{{ "/assets/css/style.css?v=" | append: site.github.build_revision | relative_url }}">
-    {% include head-custom.html %}
-  </head>
-  <body>
-    <nav class="site-nav">
-      <div class="site-inner">
-        <a class="site-name" href="/">{{ site.title }}</a>
-        <span class="site-links">
-          <a href="/"{% if page.url == "/" %} class="active"{% endif %}>Home</a>
-          <a href="/devlog/"{% if page.url contains "/devlog/" %} class="active"{% endif %}>Dev log</a>
-          <a href="/privacy"{% if page.url contains "/privacy" %} class="active"{% endif %}>Privacy</a>
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: site.lang | default: 'it' }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  {% seo %}
+
+  
+<link rel="stylesheet"
+      href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+
+<link rel="stylesheet"
+      href="{{ '/assets/css/site.css?v=' | append: site.github.build_revision | relative_url }}">
+
+  {% include head-custom.html %}
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">
+    Vai al contenuto
+  </a>
+
+  <header class="site-header">
+    <div class="site-inner">
+
+      <a class="site-brand" href="{{ '/' | relative_url }}">
+        <span class="site-name">{{ site.title }}</span>
+        <span class="site-role">Ingegnere del software</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigazione principale">
+
+        {% assign current_section = page.url | split: '/' | slice: 1 | first %}
+
+        <a href="{{ '/' | relative_url }}"
+           {% if page.url == '/' %}
+             class="active" aria-current="page"
+           {% endif %}>Home</a>
+
+        <a href="{{ '/profilo/' | relative_url }}"
+           {% if current_section == 'profilo' %}
+             class="active"
+           {% endif %}>Profilo</a>
+
+        <a href="{{ '/attivita/' | relative_url }}"
+           {% if current_section == 'attivita' %}
+             class="active"
+           {% endif %}>Attività</a>
+
+        <a href="{{ '/esperienze/' | relative_url }}"
+           {% if current_section == 'esperienze' %}
+             class="active"
+           {% endif %}>Esperienze</a>
+
+        <a href="{{ '/riflessioni/' | relative_url }}"
+           {% if current_section == 'riflessioni' or current_section == 'devlog' %}
+             class="active"
+           {% endif %}>Riflessioni</a>
+
+        <a href="{{ '/contatti/' | relative_url }}"
+           {% if current_section == 'contatti' %}
+             class="active"
+           {% endif %}>Contatti</a>
+
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content"
+        class="site-inner site-main markdown-body{% if page.wide %} site-main-wide{% endif %}">
+    {{ content }}
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-inner">
+
+      <div>
+        <span>© {{ site.time | date: "%Y" }} {{ site.title }}</span>
+        <span class="footer-motto">
+          Il metodo prima della tecnologia.
         </span>
       </div>
-    </nav>
 
-    <main class="site-inner site-main markdown-body">
-      {{ content }}
-    </main>
+      <a href="{{ '/privacy/' | relative_url }}">
+        Informativa privacy
+      </a>
 
-    <footer class="site-footer">
-      <div class="site-inner">
-        <span>© {{ site.time | date: "%Y" }} {{ site.title }}</span>
-        <a href="/privacy">Informativa privacy</a>
-      </div>
-    </footer>
-    <!--
-      Based on the jekyll-theme-primer layout (pages-themes/primer, _layouts/default.html):
-      without the anchor.js script that the theme loads from cdnjs.cloudflare.com
-      (the site loads nothing from third parties), plus a top nav and a footer.
-      Styles: assets/css/style.scss.
-    -->
-  </body>
+    </div>
+  </footer>
+</body>
 </html>

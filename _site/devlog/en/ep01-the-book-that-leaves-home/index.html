@@ -1,0 +1,404 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Episode 1 – The book that leaves home | Pietro Maggi</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Episode 1 – The book that leaves home" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="BookTrail dev log: how a one-line goal became an MVP, and what stayed out." />
+<meta name="twitter:description" property="og:description" content="BookTrail dev log: how a one-line goal became an MVP, and what stayed out." />
+<link rel="canonical" href="http://localhost:4000/devlog/en/ep01-the-book-that-leaves-home/" />
+<meta property="og:url" content="http://localhost:4000/devlog/en/ep01-the-book-that-leaves-home/" />
+<meta property="og:site_name" content="Pietro Maggi" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Episode 1 – The book that leaves home" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","description":"BookTrail dev log: how a one-line goal became an MVP, and what stayed out.","headline":"Episode 1 – The book that leaves home","url":"http://localhost:4000/devlog/en/ep01-the-book-that-leaves-home/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+<link rel="stylesheet"
+      href="/assets/css/style.css?v=28b378da941446ab4f1aadb56aab5c3ffe2fe9f2">
+
+<link rel="stylesheet"
+      href="/assets/css/site.css?v=28b378da941446ab4f1aadb56aab5c3ffe2fe9f2">
+
+  <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">
+    Vai al contenuto
+  </a>
+
+  <header class="site-header">
+    <div class="site-inner">
+
+      <a class="site-brand" href="/">
+        <span class="site-name">Pietro Maggi</span>
+        <span class="site-role">Ingegnere del software</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigazione principale">
+
+        
+
+        <a href="/"
+           >Home</a>
+
+        <a href="/profilo/"
+           >Profilo</a>
+
+        <a href="/attivita/"
+           >Attività</a>
+
+        <a href="/esperienze/"
+           >Esperienze</a>
+
+        <a href="/riflessioni/"
+           
+             class="active"
+           >Riflessioni</a>
+
+        <a href="/contatti/"
+           >Contatti</a>
+
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content"
+        class="site-inner site-main markdown-body">
+    <h1 id="episode-1--the-book-that-leaves-home">Episode 1 – The book that leaves home</h1>
+
+<p><em>BookTrail dev log · Step 1 of the system design framework: requirements · ~8 min read</em></p>
+
+<blockquote>
+  <p><strong>In this episode:</strong> how a one-line goal became an MVP; three ways to score a feature; the one question that decides what’s in and what’s out; and how I’ll find out if it works.</p>
+</blockquote>
+
+<hr />
+
+<h2 id="a-copy-of-i-promessi-sposi-in-pavia">A copy of <em>I promessi sposi</em> in Pavia</h2>
+
+<p>The first book ever registered on BookTrail’s production server was an old copy of <em>I promessi sposi</em>. City: Pavia. Distance travelled: 0.0 km. Readers: 0.</p>
+
+<p>On the map it’s a single dot, and it’s the most important dot of the whole project. BookTrail exists for that dot to move: someone picks up the book, logs where they found it, and the owner sees a line appear on the map. Then another. Then another.</p>
+
+<p>That dot arrived a couple of weeks later. The story starts on a Monday night, just before midnight, with a goal that was badly defined on purpose.</p>
+
+<h2 id="the-question">The question</h2>
+
+<p><strong>What goes into the first version of a product, and what stays out?</strong></p>
+
+<h2 id="one-line-and-two-constraints">One line and two constraints</h2>
+
+<p>This is the brief I started from (only the typos fixed):</p>
+
+<blockquote>
+  <p>Goal: create a book sharing app.</p>
+  <ul>
+    <li>implement at least one distinguishing feature that similar apps do not have</li>
+    <li>implement a “follow the book around the world” style of site</li>
+  </ul>
+</blockquote>
+
+<p>It’s a training project, but I decided to treat it as a real product: real people would use it, and new features and constraints would keep arriving. That single decision shapes everything that follows. A demo has to <em>work once</em>. A product has to <em>keep working while it changes</em>.</p>
+
+<p>A word on tools, once and for all. I build BookTrail with an AI coding assistant. The frontend is entirely AI-built. The backend is written in pairs with the AI, and I review it, run it and own it: if it breaks at 3 AM, it’s my problem, not the AI’s. This log is about the part the AI can’t do for me: deciding what to build, why, and how to tell if it was the right call. If you’re looking for someone who types every line by hand, this isn’t the log for you. If you care about judgement, trade-offs and evidence, welcome aboard.</p>
+
+<p>With a goal this vague, the worst move is to start coding. So the first deliverable wasn’t code. It was a <strong>list of candidate features, each with a score</strong>.</p>
+
+<h2 id="three-lenses-on-a-feature">Three lenses on a feature</h2>
+
+<p>The first list had 14 features, scored from 1 to 5 on <strong>impact</strong> and <strong>difficulty</strong>. Almost everything scored 4 or 5 on impact, and when everything is important, the score stops helping you choose. So I split “impact” into three questions:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Lens</th>
+      <th>The question it answers</th>
+      <th>What it drives</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>Impact</strong></td>
+      <td>Does it solve the user’s core need? Without it, does the app feel broken?</td>
+      <td>Whether the product makes sense at all</td>
+    </tr>
+    <tr>
+      <td><strong>Wow</strong></td>
+      <td>Is it surprising the first time? Will people show it to a friend?</td>
+      <td>First impressions, word of mouth</td>
+    </tr>
+    <tr>
+      <td><strong>Stick</strong></td>
+      <td>Does it bring people back after weeks and months?</td>
+      <td>Retention</td>
+    </tr>
+  </tbody>
+</table>
+
+<p>Some of the results:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>Impact</th>
+      <th>Wow</th>
+      <th>Stick</th>
+      <th>Difficulty</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Book passport (unique code + printable QR label)</td>
+      <td>5</td>
+      <td>3</td>
+      <td>2</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>World journey map</td>
+      <td>5</td>
+      <td>5</td>
+      <td>3</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>“Your book moved!” email alerts</td>
+      <td>5</td>
+      <td>3</td>
+      <td><strong>5</strong></td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>Privacy-first location (city level only)</td>
+      <td>4</td>
+      <td>1</td>
+      <td>1</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>★ Time capsule (a sealed message that opens after X km or Y readers)</td>
+      <td>4</td>
+      <td><strong>5</strong></td>
+      <td>4</td>
+      <td>2</td>
+    </tr>
+    <tr>
+      <td>★ Page-anchored, spoiler-safe notes (readers leave notes on a page; the next reader sees them only on reaching it)</td>
+      <td>5</td>
+      <td>5</td>
+      <td>4</td>
+      <td><strong>4</strong></td>
+    </tr>
+  </tbody>
+</table>
+
+<p><em>★ = not offered by similar apps, as far as I know.</em></p>
+
+<p>The interesting part appears when you compare the columns, not just the totals:</p>
+
+<ul>
+  <li><strong>Email alerts</strong> score low on wow (nobody shows off an email to friends), but top marks on stick: they’re what brings people back.</li>
+  <li><strong>The time capsule</strong> gets the highest wow score for one of the lowest difficulty scores: the cheapest way to surprise users.</li>
+  <li><strong>Privacy-first location</strong> scores 1 on both wow and stick. Users never notice it, yet their trust depends on it.</li>
+</ul>
+
+<p><strong>The concept:</strong> a single “priority” number hides <em>different kinds</em> of value. Separate lenses make the argument explicit: “we’re building this to bring people back” is a sentence a team can discuss; “it’s a 4” isn’t.</p>
+
+<h2 id="the-knife-does-the-core-loop-break-without-it">The knife: does the core loop break without it?</h2>
+
+<p>Scores put features in order, but they don’t tell you where to cut. For that, two definitions help:</p>
+
+<ul>
+  <li><strong>MVP</strong> (minimum viable product): the smallest version of a product that still lets real users do the one thing it’s for. Its goal is to learn, quickly and cheaply, whether it’s worth building more.</li>
+  <li><strong>Core loop</strong>: that one thing, written as the sequence of steps a user repeats. For BookTrail it looks like this:</li>
+</ul>
+
+<p><img src="/devlog/img/ep01-core-loop.svg" alt="BookTrail's core loop" /></p>
+
+<p>Then every feature faces the same question: <strong>does the core loop break without it?</strong></p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Feature</th>
+      <th>MVP?</th>
+      <th>Why</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Book passport</td>
+      <td>✅ In</td>
+      <td>No code, no tracking. Cut down to a generated code and a printable label.</td>
+    </tr>
+    <tr>
+      <td>Journey map</td>
+      <td>✅ Simplified</td>
+      <td>It’s the “follow the book” constraint. Pins and lines on a free map, no animation.</td>
+    </tr>
+    <tr>
+      <td>Log “found here / released there”</td>
+      <td>✅ Simplified</td>
+      <td>The core action. City, date and a short note; photos can wait.</td>
+    </tr>
+    <tr>
+      <td>Moved alerts</td>
+      <td>✅ Simplified</td>
+      <td>The reason to come back. Email only, no push notifications.</td>
+    </tr>
+    <tr>
+      <td>Privacy-first location</td>
+      <td>✅ In</td>
+      <td>Almost free from day one, expensive to retrofit.</td>
+    </tr>
+    <tr>
+      <td>★ Time capsule</td>
+      <td>✅ In</td>
+      <td>Covers the “distinctive feature” constraint at the lowest cost.</td>
+    </tr>
+    <tr>
+      <td>★ Page-anchored notes</td>
+      <td>❌ Version 2</td>
+      <td>The strongest distinctive feature, but too hard for a first version.</td>
+    </tr>
+    <tr>
+      <td>Moderation</td>
+      <td>⚠️ Minimal</td>
+      <td>A “report” button and an admin “hide” action. Nothing more.</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><strong>“Expensive to retrofit”</strong> is the best argument for putting something unglamorous into an MVP. Store exact GPS positions for a year, then decide to protect privacy, and you have a year of sensitive data to clean up. BookTrail stores only a city name and coordinates rounded to about 1 km, from the very first row.</p>
+
+<p>Then there are the <strong>enablers</strong>: user accounts, the book page that opens when you scan the QR code, a home page. Nobody calls them features, yet nothing works without them. Put them on the list.</p>
+
+<h2 id="one-decision-id-challenge">One decision I’d challenge</h2>
+
+<p>Among the early choices (web first, English interface, the owner picks whether the capsule opens by kilometres or by readers) one deserves a second look: <strong>everyone needs an account to log a book.</strong> The recommendation was to let finders log anonymously; I chose accounts for everyone, for less spam and a simpler model.</p>
+
+<p>Today I’d challenge it. What if a stranger finds the book? They’re the person the whole loop depends on, and the one with the least reason to bother. Asking them to sign up first is one more reason to give up. And since BookTrail went online <strong>invite-only</strong>, they can’t even sign up: they can see the book’s page, but they <em>can’t log it</em>.</p>
+
+<p>I’m keeping the decision, deliberately: the first users are friends. But it’s written down as a known risk, with the event that will force me to revisit it: the first book found by someone outside the circle.</p>
+
+<h2 id="how-will-i-know-if-it-works">How will I know if it works?</h2>
+
+<p>An MVP is an experiment, so decide how to measure it <strong>before</strong> the results arrive.</p>
+
+<p>BookTrail has <strong>no analytics</strong> by design, but it doesn’t need them to start: every step of the core loop already leaves a row in a table. A few SQL queries tell me whether books get found by someone other than their owner, whether people use the time capsule, whether they come back in the following weeks.</p>
+
+<p>Those rows record what <strong>happened</strong>. They’re silent about what <strong>didn’t</strong>. If a book’s last entry is three weeks old, the table can’t tell me whether it’s sitting on a shelf, whether someone found it and didn’t bother to log it, or whether they tried and gave up. Yet those missing steps are exactly where the loop breaks. And with ten invited friends, even the numbers that do exist are too few to mean much.</p>
+
+<p>That’s why I’ll also talk to the users: five short chats, in person or on the phone, built around one question: <em>“What did you do the last time you had the book in your hands?”</em> Asking about real events, not opinions (“would you use…?”), surfaces the steps the database never saw: the label nobody noticed, the sign-up that felt like too much effort. The data says <em>what</em> people did; the chats say <em>why</em>, and what they didn’t do.</p>
+
+<h2 id="critical-look">Critical look</h2>
+
+<ul>
+  <li><strong>The lenses were scored by one person.</strong> Wow and stick are guesses until real users arrive; I’ll score them again after the first feedback.</li>
+  <li><strong>The biggest risk isn’t technical.</strong> It’s whether a stranger bothers to log a book, and an MVP tested by friends only partly answers that.</li>
+</ul>
+
+<h2 id="takeaways">Takeaways</h2>
+
+<ul>
+  <li>Before coding a vague goal, <strong>list and score</strong> the candidate features. Writing it down is the cheapest kind of design.</li>
+  <li>Use <strong>separate lenses</strong> (impact, wow, stick): they turn “it’s important” into an argument.</li>
+  <li>Cut the scope with one question: <strong>does the core loop break without it?</strong> Then list the <strong>enablers</strong>.</li>
+</ul>
+
+<h2 id="next-episode">Next episode</h2>
+
+<p>So the MVP was scoped, built, and working on my laptop. The copy of <em>I promessi sposi</em> was ready to leave home. One last question stood between the laptop and the real world, and it was far less romantic than maps and time capsules: <em>how many people could I actually invite?</em></p>
+
+<p>I estimated the capacity of the whole system and measured it with a load test. The limit wasn’t the server, the database or the network. It was a quota of <strong>300 emails a day</strong>.</p>
+
+<p><strong>Episode 2: 450 users and an email quota.</strong></p>
+
+<p><em>What would you have cut from this MVP that I kept? Tell me in the comments.</em></p>
+
+
+<!--
+  Comments with giscus (GitHub Discussions), loaded only on request:
+  nothing is requested from giscus.app or GitHub until the reader clicks the button.
+  See the "Commenti" section of the privacy notice.
+-->
+
+<section id="comments" class="border-top border-gray-light mt-5 pt-3">
+  
+  <h2>Comments</h2>
+  <p class="text-gray">
+    Comments are powered by <a href="https://giscus.app">giscus</a> and stored as public GitHub Discussions:
+    you need a GitHub account to comment. Clicking the button connects your browser to giscus.app and GitHub
+    (see the <a href="/privacy">privacy notice</a>, in Italian).
+  </p>
+  <button type="button" class="btn" id="load-comments">Show comments</button>
+  
+  <div id="giscus-container"></div>
+</section>
+<script>
+  document.getElementById('load-comments').addEventListener('click', function () {
+    var s = document.createElement('script');
+    s.src = 'https://giscus.app/client.js';
+    s.setAttribute('data-repo', 'pietromaggi/pietromaggi.github.io');
+    s.setAttribute('data-repo-id', 'R_kgDOTqg3Fg');
+    s.setAttribute('data-category', 'Dev log comments');
+    s.setAttribute('data-category-id', 'DIC_kwDOTqg3Fs4DMaKG');
+    s.setAttribute('data-mapping', 'pathname');
+    s.setAttribute('data-strict', '1');
+    s.setAttribute('data-reactions-enabled', '1');
+    s.setAttribute('data-emit-metadata', '0');
+    s.setAttribute('data-input-position', 'bottom');
+    s.setAttribute('data-theme', 'light');
+    s.setAttribute('data-lang', 'en');
+    s.setAttribute('crossorigin', 'anonymous');
+    s.async = true;
+    document.getElementById('giscus-container').appendChild(s);
+    this.remove();
+  });
+</script>
+
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-inner">
+
+      <div>
+        <span>© 2026 Pietro Maggi</span>
+        <span class="footer-motto">
+          Il metodo prima della tecnologia.
+        </span>
+      </div>
+
+      <a href="/privacy/">
+        Informativa privacy
+      </a>
+
+    </div>
+  </footer>
+</body>
+</html>

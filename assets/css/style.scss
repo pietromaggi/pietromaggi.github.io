@@ -1,54 +1,312 @@
+
 ---
 ---
 
 @import "{{ site.theme }}";
 
-/* Small touches on top of the Primer theme: top nav, reading column, tables, code, footer. */
+/* ========================================
+   Design tokens
+   ======================================== */
 
-.site-inner {
-  max-width: 720px;
-  margin: 0 auto;
-  padding-left: 16px;
-  padding-right: 16px;
+:root {
+  --color-background: #F5F1E8;
+  --color-heading: #34473F;
+  --color-text: #34473F;
+  --color-secondary: #536459;
+  --color-muted: #637268;
+  --color-accent: #82937D;
+  --color-border: #D6D9CD;
+  --color-surface: #E7E9DE;
+
+  --font-body: system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --width-site: 1120px;
+  --width-reading: 760px;
+
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 40px;
+  --space-xl: 64px;
+
+  --radius: 6px;
 }
 
-.site-nav {
-  border-bottom: 1px solid #d0d7de;
+/* ========================================
+   Base
+   ======================================== */
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  background: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+a {
+  color: var(--color-heading);
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-heading);
+  outline-offset: 4px;
+}
+
+.site-inner {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--width-site);
+  margin: 0 auto;
+  padding-inline: var(--space-md);
+}
+
+/* ========================================
+   Accessibility
+   ======================================== */
+
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: var(--space-sm);
+  z-index: 100;
+  padding: var(--space-xs) var(--space-sm);
+  background: var(--color-heading);
+  color: white;
+}
+
+.skip-link:focus {
+  top: var(--space-xs);
+  color: white;
+}
+
+/* ========================================
+   Header and navigation
+   ======================================== */
+
+.site-header {
+  border-bottom: 1px solid var(--color-border);
 
   .site-inner {
     display: flex;
     justify-content: space-between;
     align-items: center;
     flex-wrap: wrap;
-    gap: 8px;
-    padding-top: 14px;
-    padding-bottom: 14px;
+    gap: var(--space-md);
+    padding-block: var(--space-md);
   }
-  .site-name { font-weight: 600; color: #24292f; }
-  .site-links a { margin-left: 18px; color: #57606a; }
-  .site-links a:first-child { margin-left: 0; }
-  .site-links a.active { color: #24292f; font-weight: 600; }
 }
+
+.site-brand {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+
+  &:hover {
+    text-decoration: none;
+  }
+}
+
+.site-name {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--color-heading);
+}
+
+.site-role {
+  font-size: 13px;
+  color: var(--color-secondary);
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+
+  a {
+    padding-block: 4px;
+    color: var(--color-secondary);
+    font-size: 14px;
+    text-decoration: none;
+
+    &:hover,
+    &.active {
+      color: var(--color-heading);
+      text-decoration: underline;
+      text-underline-offset: 6px;
+    }
+
+    &.active {
+      font-weight: 600;
+    }
+  }
+}
+
+/* ========================================
+   Main content
+   ======================================== */
 
 .site-main {
-  padding-top: 32px;
-  padding-bottom: 32px;
-
-  table { display: table; width: 100%; font-size: 15px; }
-  tr:nth-child(2n) { background: #f6f8fa; }
-  pre { border-radius: 6px; }
-  img { display: block; margin: 16px auto; }
+  flex: 1;
+  max-width: var(--width-reading);
+  padding-block: var(--space-xl);
 }
 
+.site-main-wide {
+  max-width: var(--width-site);
+}
+
+.markdown-body {
+  background: transparent;
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.75;
+
+  h1, h2, h3, h4 {
+    color: var(--color-heading);
+    line-height: 1.3;
+    font-weight: 600;
+  }
+
+  h1 {
+    font-size: clamp(32px, 5vw, 46px);
+    border-bottom: 0;
+    margin-bottom: var(--space-md);
+  }
+
+  h2 {
+    font-size: 26px;
+    border-bottom: 0;
+    margin-top: var(--space-lg);
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  p {
+    margin-bottom: var(--space-sm);
+  }
+
+  a {
+    color: var(--color-heading);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  hr {
+    height: 1px;
+    background: var(--color-border);
+    border: 0;
+    margin-block: var(--space-lg);
+  }
+
+  blockquote {
+    margin-block: var(--space-md);
+    padding: var(--space-md);
+    background: var(--color-surface);
+    border-left: 3px solid var(--color-accent);
+    color: var(--color-heading);
+  }
+
+  table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    font-size: 15px;
+
+    tr {
+      background: transparent;
+      border-color: var(--color-border);
+    }
+
+    tr:nth-child(2n) {
+      background: var(--color-surface);
+    }
+
+    th, td {
+      border-color: var(--color-border);
+    }
+  }
+
+  pre {
+    background: var(--color-surface);
+    border-radius: var(--radius);
+    padding: var(--space-sm);
+    overflow-x: auto;
+  }
+
+  img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: var(--space-md) auto;
+    background: transparent;
+  }
+}
+
+/* ========================================
+   Footer
+   ======================================== */
+
 .site-footer {
-  border-top: 1px solid #d0d7de;
-  color: #57606a;
-  font-size: 14px;
+  border-top: 1px solid var(--color-border);
+  color: var(--color-secondary);
+  font-size: 13px;
 
   .site-inner {
     display: flex;
     justify-content: space-between;
-    padding-top: 16px;
-    padding-bottom: 16px;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: var(--space-sm);
+    padding-block: var(--space-md);
+  }
+
+  a {
+    color: var(--color-secondary);
+  }
+}
+
+.footer-motto {
+  display: block;
+  margin-top: 4px;
+}
+
+/* ========================================
+   Responsive
+   ======================================== */
+
+@media (max-width: 768px) {
+
+  .site-inner {
+    padding-inline: var(--space-sm);
+  }
+
+  .site-header .site-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-sm);
+  }
+
+  .site-nav {
+    column-gap: var(--space-sm);
+    row-gap: var(--space-xs);
+  }
+
+  .site-main {
+    padding-block: var(--space-lg);
+  }
+
+  .site-footer .site-inner {
+    align-items: flex-start;
+    flex-direction: column;
   }
 }
