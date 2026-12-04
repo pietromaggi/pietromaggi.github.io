@@ -1,0 +1,43 @@
+---
+layout: default
+---
+
+<article class="reflection-detail">
+
+  <header class="reflection-header">
+    <p class="eyebrow">
+      {{ page.category | escape }}
+    </p>
+
+    <h1>{{ page.title | escape }}</h1>
+
+    <div class="accent-line" aria-hidden="true"></div>
+
+    {% if page.summary %}
+    <p class="reflection-summary">
+      {{ page.summary | escape }}
+    </p>
+    {% endif %}
+
+    {% if page.date %}
+    <p class="reflection-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">
+        {{ page.date | date: "%d/%m/%Y" }}
+      </time>
+    </p>
+    {% endif %}
+  </header>
+
+  <div class="reflection-content">
+    {{ content }}
+  </div>
+
+</article>
+
+<hr>
+
+<p>
+  <a href="{{ '/riflessioni/' | relative_url }}">
+    ← Tutte le riflessioni
+  </a>
+</p>

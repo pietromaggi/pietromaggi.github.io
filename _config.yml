@@ -1,3 +1,11 @@
 title: Pietro Maggi
 theme: jekyll-theme-primer
 lang: it
+
+collections:
+  esperienze:
+    output: true
+    permalink: /esperienze/:name/
+  riflessioni:
+    output: true
+    permalink: /riflessioni/:name/

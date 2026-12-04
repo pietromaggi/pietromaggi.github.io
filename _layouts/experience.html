@@ -1,0 +1,54 @@
+---
+layout: default
+---
+
+<article class="experience-detail">
+
+  <header class="experience-header">
+    <p class="eyebrow">{{ page.category | escape }}</p>
+
+    <h1>{{ page.title | escape }}</h1>
+
+    <div class="accent-line" aria-hidden="true"></div>
+
+    <p class="experience-summary">
+      {{ page.summary | escape }}
+    </p>
+  </header>
+
+  {% if page.before and page.after %}
+  <div class="experience-result">
+    <div>
+      <span class="result-label">Prima</span>
+      <span class="result-value">{{ page.before }}</span>
+    </div>
+
+    <span class="result-arrow" aria-hidden="true">→</span>
+
+    <div>
+      <span class="result-label">Dopo</span>
+      <span class="result-value">{{ page.after }}</span>
+    </div>
+  </div>
+  {% endif %}
+
+  <div class="experience-content">
+    {{ content }}
+  </div>
+
+</article>
+
+<hr>
+
+<p>
+  <a href="{{ '/esperienze/' | relative_url }}">
+    ← Tutte le esperienze
+  </a>
+</p>
+
+<div class="home-actions">
+  <a class="action-secondary"
+     href="{{ '/contatti/' | relative_url }}">
+    Parliamone
+  </a>
+</div>

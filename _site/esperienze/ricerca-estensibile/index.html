@@ -1,0 +1,199 @@
+
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Progettare un sistema che possa evolvere | Pietro Maggi</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Progettare un sistema che possa evolvere" />
+<meta property="og:locale" content="it" />
+<meta name="description" content="Il contesto" />
+<meta name="twitter:description" property="og:description" content="Il contesto" />
+<link rel="canonical" href="http://localhost:4000/esperienze/ricerca-estensibile/" />
+<meta property="og:url" content="http://localhost:4000/esperienze/ricerca-estensibile/" />
+<meta property="og:site_name" content="Pietro Maggi" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-04T22:10:12+01:00" />
+<meta property="article:modified_time" content="2026-12-04T22:10:12+01:00" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Progettare un sistema che possa evolvere" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-12-04T22:10:12+01:00","datePublished":"2026-12-04T22:10:12+01:00","description":"Il contesto","headline":"Progettare un sistema che possa evolvere","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/esperienze/ricerca-estensibile/"},"url":"http://localhost:4000/esperienze/ricerca-estensibile/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+<link rel="stylesheet"
+      href="/assets/css/style.css?v=8956c89b522983540369576dc0785951a37660a4">
+
+<link rel="stylesheet"
+      href="/assets/css/site.css?v=8956c89b522983540369576dc0785951a37660a4">
+
+  <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">
+    Vai al contenuto
+  </a>
+
+  <header class="site-header">
+    <div class="site-inner">
+
+      <a class="site-brand" href="/">
+        <span class="site-name">Pietro Maggi</span>
+        <span class="site-role">Ingegnere del software</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navigazione principale">
+
+        
+
+        <a href="/"
+           >Home</a>
+
+        <a href="/profilo/"
+           >Profilo</a>
+
+        <a href="/attivita/"
+           >Attività</a>
+
+        <a href="/esperienze/"
+           
+             class="active"
+           >Esperienze</a>
+
+        <a href="/riflessioni/"
+           >Riflessioni</a>
+
+        <a href="/contatti/"
+           >Contatti</a>
+
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content"
+        class="site-inner site-main markdown-body">
+    <article class="experience-detail">
+
+  <header class="experience-header">
+    <p class="eyebrow">Progettazione architetturale</p>
+
+    <h1>Progettare un sistema che possa evolvere</h1>
+
+    <div class="accent-line" aria-hidden="true"></div>
+
+    <p class="experience-summary">
+      Integrare nuove fonti informative in un sistema di ricerca senza doverne modificare l&#39;architettura complessiva.
+    </p>
+  </header>
+
+  
+
+  <div class="experience-content">
+    <h2 id="il-contesto">Il contesto</h2>
+
+<p>Un sistema di ricerca doveva integrare contenuti
+provenienti da fonti eterogenee: articoli, documenti
+gestiti da un CMS e contenuti provenienti
+dai social network.</p>
+
+<p>L’obiettivo era consentire l’integrazione
+di nuove fonti senza dover modificare
+il funzionamento complessivo del sistema.</p>
+
+<h2 id="la-scelta-progettuale">La scelta progettuale</h2>
+
+<p>Ho definito un’interfaccia comune per rappresentare
+i dati, separando la raccolta delle informazioni
+dalla loro indicizzazione, ricerca e presentazione.</p>
+
+<p>Elasticsearch è stato utilizzato come motore
+di ricerca, sfruttandone le funzionalità native
+di replica in una configurazione di produzione
+a tre nodi.</p>
+
+<p>L’aggiornamento dell’indice poteva avvenire
+attraverso attività pianificate, controllando
+il traffico in ingresso, oppure su richiesta
+mediante un’API REST.</p>
+
+<p>Anche la presentazione dei risultati seguiva
+lo stesso principio: un modello dati comune
+e modalità di rappresentazione specifiche
+per le diverse tipologie di contenuto,
+gestite attraverso un plugin JavaScript.</p>
+
+<h2 id="il-risultato">Il risultato</h2>
+
+<p>L’integrazione di una nuova fonte richiedeva
+l’implementazione di un endpoint e di un template
+di rappresentazione.</p>
+
+<p>Era sufficiente distribuire questi nuovi componenti,
+senza riprogettare o ridistribuire l’intero sistema.</p>
+
+<h2 id="la-riflessione">La riflessione</h2>
+
+<p>Progettare per l’evoluzione non significa
+necessariamente anticipare ogni possibile
+esigenza futura.</p>
+
+<p>Significa riconoscere ciò che può cambiare,
+separarlo da ciò che rimane stabile
+e rendere il cambiamento il più semplice possibile.</p>
+
+  </div>
+
+</article>
+
+<hr>
+
+<p>
+  <a href="/esperienze/">
+    ← Tutte le esperienze
+  </a>
+</p>
+
+<div class="home-actions">
+  <a class="action-secondary"
+     href="/contatti/">
+    Parliamone
+  </a>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-inner">
+
+      <div>
+        <span>© 2026 Pietro Maggi</span>
+        <span class="footer-motto">
+          Il metodo prima della tecnologia.
+        </span>
+      </div>
+
+      <a href="/privacy/">
+        Informativa privacy
+      </a>
+
+    </div>
+  </footer>
+</body>
+</html>
