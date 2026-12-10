@@ -1,4 +1,5 @@
 ---
+ref: exp-sync
 layout: experience
 title: Da quaranta minuti a pochi secondi
 category: Ottimizzazione applicativa

@@ -1,6 +1,13 @@
-
+{%- assign lang = page.lang | default: site.lang | default: 'it' -%}
+{%- assign t = site.data.i18n[lang] -%}
+{%- if lang == 'en' %}{% assign other = 'it' %}{% else %}{% assign other = 'en' %}{% endif -%}
+{%- assign alt = nil -%}
+{%- if page.ref -%}
+  {%- assign twins = site.pages | concat: site.documents | where: "ref", page.ref -%}
+  {%- assign alt = twins | where: "lang", other | first -%}
+{%- endif -%}
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: 'it' }}">
+<html lang="{{ lang }}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport"
@@ -8,7 +15,11 @@
 
   {% seo %}
 
-  
+  {% if alt %}
+  <link rel="alternate" hreflang="{{ lang }}" href="{{ page.url | absolute_url }}">
+  <link rel="alternate" hreflang="{{ other }}" href="{{ alt.url | absolute_url }}">
+  {% endif %}
+
 <link rel="stylesheet"
       href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
 
@@ -20,50 +31,35 @@
 
 <body>
   <a class="skip-link" href="#main-content">
-    Vai al contenuto
+    {{ t.skip_link }}
   </a>
 
   <header class="site-header">
     <div class="site-inner">
 
-      <a class="site-brand" href="{{ '/' | relative_url }}">
+      <a class="site-brand" href="{{ t.home | relative_url }}">
         <span class="site-name">{{ site.title }}</span>
-        <span class="site-role">Ingegnere del software</span>
+        <span class="site-role">{{ t.role }}</span>
       </a>
 
-      <nav class="site-nav" aria-label="Navigazione principale">
+      <nav class="site-nav" aria-label="{{ t.nav_label }}">
 
-        {% assign current_section = page.url | split: '/' | slice: 1 | first %}
+        {% for item in t.nav %}
+          {% if item.url == t.home %}
+            {% assign active = false %}{% if page.url == item.url %}{% assign active = true %}{% endif %}
+          {% else %}
+            {% assign active = false %}
+            {% if page.url contains item.url %}{% assign active = true %}{% endif %}
+            {% if item.also and page.url contains item.also %}{% assign active = true %}{% endif %}
+          {% endif %}
+        <a href="{{ item.url | relative_url }}"
+           {% if active %}class="active"{% if page.url == item.url %} aria-current="page"{% endif %}{% endif %}>{{ item.title }}</a>
+        {% endfor %}
 
-        <a href="{{ '/' | relative_url }}"
-           {% if page.url == '/' %}
-             class="active" aria-current="page"
-           {% endif %}>Home</a>
-
-        <a href="{{ '/profilo/' | relative_url }}"
-           {% if current_section == 'profilo' %}
-             class="active"
-           {% endif %}>Profilo</a>
-
-        <a href="{{ '/attivita/' | relative_url }}"
-           {% if current_section == 'attivita' %}
-             class="active"
-           {% endif %}>Attività</a>
-
-        <a href="{{ '/esperienze/' | relative_url }}"
-           {% if current_section == 'esperienze' %}
-             class="active"
-           {% endif %}>Esperienze</a>
-
-        <a href="{{ '/riflessioni/' | relative_url }}"
-           {% if current_section == 'riflessioni' or current_section == 'devlog' %}
-             class="active"
-           {% endif %}>Riflessioni</a>
-
-        <a href="{{ '/contatti/' | relative_url }}"
-           {% if current_section == 'contatti' %}
-             class="active"
-           {% endif %}>Contatti</a>
+        <a class="lang-switch"
+           href="{% if alt %}{{ alt.url | relative_url }}{% else %}{{ site.data.i18n[other].home | relative_url }}{% endif %}"
+           hreflang="{{ other }}" lang="{{ other }}"
+           title="{{ t.switch.title }}">{{ t.switch.label }}</a>
 
       </nav>
     </div>
@@ -80,12 +76,12 @@
       <div>
         <span>© {{ site.time | date: "%Y" }} {{ site.title }}</span>
         <span class="footer-motto">
-          Il metodo prima della tecnologia.
+          {{ t.motto }}
         </span>
       </div>
 
-      <a href="{{ '/privacy/' | relative_url }}">
-        Informativa privacy
+      <a href="{{ t.privacy.url | relative_url }}">
+        {{ t.privacy.title }}
       </a>
 
     </div>

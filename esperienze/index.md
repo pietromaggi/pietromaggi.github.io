@@ -1,4 +1,5 @@
 ---
+ref: experience
 layout: default
 title: Esperienze
 description: Esperienze professionali di progettazione, sviluppo, manutenzione evolutiva e formazione tecnica.
@@ -19,7 +20,7 @@ professionali nelle quali comprendere il problema
 ha rappresentato una parte fondamentale della soluzione.
 
 <div class="experience-catalog">
-  {% assign experiences = site.esperienze | sort: "order" %}
+  {% assign experiences = site.esperienze | where: "lang", page.lang | sort: "order" %}
   {% for experience in experiences %}
   <article class="experience-entry">
     <p class="eyebrow">

@@ -10,7 +10,7 @@
   <p class="text-gray">
     I commenti sono gestiti da <a href="https://giscus.app">giscus</a> e salvati come discussioni pubbliche su GitHub:
     per commentare serve un account GitHub. Cliccando il pulsante il tuo browser si collega a giscus.app e GitHub
-    (vedi l'<a href="/privacy">informativa privacy</a>).
+    (vedi l'<a href="{{ site.data.i18n.it.privacy.url | relative_url }}">informativa privacy</a>).
   </p>
   <button type="button" class="btn" id="load-comments">Mostra i commenti</button>
   {% else %}
@@ -18,7 +18,7 @@
   <p class="text-gray">
     Comments are powered by <a href="https://giscus.app">giscus</a> and stored as public GitHub Discussions:
     you need a GitHub account to comment. Clicking the button connects your browser to giscus.app and GitHub
-    (see the <a href="/privacy">privacy notice</a>, in Italian).
+    (see the <a href="{{ site.data.i18n.en.privacy.url | relative_url }}">privacy notice</a>).
   </p>
   <button type="button" class="btn" id="load-comments">Show comments</button>
   {% endif %}

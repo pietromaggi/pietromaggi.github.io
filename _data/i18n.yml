@@ -1,0 +1,44 @@
+# Interface strings, one block per language (see `lang` in _config.yml defaults).
+it:
+  home: /
+  role: Ingegnere del software
+  skip_link: Vai al contenuto
+  nav_label: Navigazione principale
+  nav:
+    - { title: Home, url: / }
+    - { title: Profilo, url: /profilo/ }
+    - { title: Attività, url: /attivita/ }
+    - { title: Esperienze, url: /esperienze/ }
+    - { title: Riflessioni, url: /riflessioni/, also: /devlog/ }
+    - { title: Contatti, url: /contatti/ }
+  switch: { label: EN, title: English version }
+  motto: Il metodo prima della tecnologia.
+  privacy: { title: Informativa privacy, url: /privacy/ }
+  before: Prima
+  after: Dopo
+  all_experiences: { title: ← Tutte le esperienze, url: /esperienze/ }
+  all_reflections: { title: ← Tutte le riflessioni, url: /riflessioni/ }
+  lets_talk: { title: Parliamone, url: /contatti/ }
+  date_format: "%d/%m/%Y"
+
+en:
+  home: /en/
+  role: Software engineer
+  skip_link: Skip to content
+  nav_label: Main navigation
+  nav:
+    - { title: Home, url: /en/ }
+    - { title: Profile, url: /en/profile/ }
+    - { title: Services, url: /en/services/ }
+    - { title: Experience, url: /en/experience/ }
+    - { title: Reflections, url: /en/reflections/, also: /devlog/ }
+    - { title: Contact, url: /en/contact/ }
+  switch: { label: IT, title: Versione italiana }
+  motto: Method before technology.
+  privacy: { title: Privacy notice, url: /en/privacy/ }
+  before: Before
+  after: After
+  all_experiences: { title: ← All experience, url: /en/experience/ }
+  all_reflections: { title: ← All reflections, url: /en/reflections/ }
+  lets_talk: { title: Let's talk, url: /en/contact/ }
+  date_format: "%b %-d, %Y"

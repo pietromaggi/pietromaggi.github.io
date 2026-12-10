@@ -1,4 +1,5 @@
 ---
+ref: reflections
 layout: default
 title: Riflessioni
 description: Riflessioni sull'ingegneria del software, approfondimenti tecnici, esperimenti e diari di sviluppo.
@@ -26,7 +27,7 @@ e osservare le cose da prospettive differenti.
 ## Riflessioni e approfondimenti
 
 <div class="reflection-catalog">
-  {% assign articles = site.riflessioni | sort: "date" | reverse %}
+  {% assign articles = site.riflessioni | where: "lang", page.lang | sort: "date" | reverse %}
   {% for article in articles %}
   <article class="reflection-entry">
 

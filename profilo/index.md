@@ -1,4 +1,5 @@
 ---
+ref: profile
 layout: default
 title: Profilo
 description: Il mio percorso professionale, la curiosità e i principi che guidano il mio lavoro di ingegnere del software.

@@ -9,3 +9,24 @@ collections:
   riflessioni:
     output: true
     permalink: /riflessioni/:name/
+# Language: Italian at the root, English under /en/ (and in _esperienze/en, _riflessioni/en).
+# Twin pages in the two languages share the same `ref` in their front matter.
+defaults:
+  - scope:
+      path: ""
+    values:
+      lang: it
+  - scope:
+      path: "en"
+    values:
+      lang: en
+  - scope:
+      path: "_esperienze/en"
+    values:
+      lang: en
+      permalink: /en/experience/:name/
+  - scope:
+      path: "_riflessioni/en"
+    values:
+      lang: en
+      permalink: /en/reflections/:name/

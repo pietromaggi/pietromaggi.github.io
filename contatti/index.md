@@ -1,4 +1,5 @@
 ---
+ref: contact
 layout: default
 title: Contatti
 description: Contattami per collaborazioni professionali nell'ambito dell'ingegneria del software, della formazione tecnica e del mentoring.

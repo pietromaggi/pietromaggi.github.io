@@ -1,4 +1,5 @@
 ---
+ref: exp-mentoring
 layout: experience
 title: Imparare ad affrontare problemi sconosciuti
 category: Formazione e mentoring

@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+{% assign t = site.data.i18n[page.lang] %}
 
 <article class="reflection-detail">
 
@@ -22,7 +23,7 @@ layout: default
     {% if page.date %}
     <p class="reflection-meta">
       <time datetime="{{ page.date | date_to_xmlschema }}">
-        {{ page.date | date: "%d/%m/%Y" }}
+        {{ page.date | date: t.date_format }}
       </time>
     </p>
     {% endif %}
@@ -37,7 +38,7 @@ layout: default
 <hr>
 
 <p>
-  <a href="{{ '/riflessioni/' | relative_url }}">
-    ← Tutte le riflessioni
+  <a href="{{ t.all_reflections.url | relative_url }}">
+    {{ t.all_reflections.title }}
   </a>
 </p>

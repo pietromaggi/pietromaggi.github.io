@@ -1,4 +1,5 @@
 ---
+ref: home
 layout: default
 title: Ingegnere del software freelance
 description: Progettazione, sviluppo ed evoluzione del software. Formazione tecnica e mentoring per sviluppatori.
@@ -72,6 +73,7 @@ wide: true
 
 <div class="experience-list">
   {% assign featured = site.esperienze
+     | where: "lang", page.lang
      | where: "featured", true
      | sort: "order" %}
 

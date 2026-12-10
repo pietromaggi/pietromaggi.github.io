@@ -1,4 +1,5 @@
 ---
+ref: services
 layout: default
 title: Attività
 description: Progettazione, sviluppo, manutenzione evolutiva e formazione tecnica. Un metodo di lavoro orientato alla comprensione del software e all'autonomia delle persone.

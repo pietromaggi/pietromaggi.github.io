@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+{% assign t = site.data.i18n[page.lang] %}
 
 <article class="experience-detail">
 
@@ -19,14 +20,14 @@ layout: default
   {% if page.before and page.after %}
   <div class="experience-result">
     <div>
-      <span class="result-label">Prima</span>
+      <span class="result-label">{{ t.before }}</span>
       <span class="result-value">{{ page.before }}</span>
     </div>
 
     <span class="result-arrow" aria-hidden="true">→</span>
 
     <div>
-      <span class="result-label">Dopo</span>
+      <span class="result-label">{{ t.after }}</span>
       <span class="result-value">{{ page.after }}</span>
     </div>
   </div>
@@ -41,14 +42,14 @@ layout: default
 <hr>
 
 <p>
-  <a href="{{ '/esperienze/' | relative_url }}">
-    ← Tutte le esperienze
+  <a href="{{ t.all_experiences.url | relative_url }}">
+    {{ t.all_experiences.title }}
   </a>
 </p>
 
 <div class="home-actions">
   <a class="action-secondary"
-     href="{{ '/contatti/' | relative_url }}">
-    Parliamone
+     href="{{ t.lets_talk.url | relative_url }}">
+    {{ t.lets_talk.title }}
   </a>
 </div>
