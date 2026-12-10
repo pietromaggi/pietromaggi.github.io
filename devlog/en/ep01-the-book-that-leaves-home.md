@@ -1,4 +1,5 @@
 ---
+ref: devlog-ep01
 layout: devlog
 title: "Episode 1 – The book that leaves home"
 lang: en

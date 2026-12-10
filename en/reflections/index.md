@@ -92,7 +92,7 @@ the experiments and the second thoughts.
     the journey, not just the destination.
   </p>
 
-  <a href="{{ '/devlog/' | relative_url }}">
+  <a href="{{ '/en/devlog/' | relative_url }}">
     Explore the dev log →
   </a>
 

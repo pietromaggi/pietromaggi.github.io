@@ -112,7 +112,7 @@ wide: true
   </p>
 
   <p>
-    <a href="{{ '/devlog/' | relative_url }}">
+    <a href="{{ '/en/devlog/' | relative_url }}">
       BookTrail dev log
     </a>
     — the development diary of a real service.

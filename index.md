@@ -115,8 +115,7 @@ wide: true
     <a href="{{ '/devlog/' | relative_url }}">
       BookTrail dev log
     </a>
-    — il diario di sviluppo di un servizio reale,
-    in inglese.
+    — il diario di sviluppo di un servizio reale.
   </p>
 </section>
 

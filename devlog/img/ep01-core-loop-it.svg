@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" font-family="Segoe UI, Helvetica, Arial, sans-serif" role="img" aria-labelledby="title desc">
+  <title id="title">Il core loop di BookTrail</title>
+  <desc id="desc">Registri un libro, attacchi l'etichetta all'interno, qualcuno lo trova e lo registra, il proprietario riceve l'email "Il tuo libro si è mosso!" e lo vede spostarsi sulla mappa. Il libro viene rilasciato di nuovo e il ciclo riparte da "qualcuno lo trova".</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#555"/>
+    </marker>
+    <marker id="arrow-orange" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#e8590c"/>
+    </marker>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#1c7ed6"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="260" fill="#ffffff"/>
+
+  <!-- setup steps (once per book) -->
+  <g font-size="15" text-anchor="middle" fill="#333">
+    <rect x="20"  y="90" width="160" height="70" rx="10" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1.5"/>
+    <text x="100" y="120">Registri</text><text x="100" y="140">un libro</text>
+
+    <rect x="210" y="90" width="160" height="70" rx="10" fill="#f1f3f5" stroke="#adb5bd" stroke-width="1.5"/>
+    <text x="290" y="120">Attacchi</text><text x="290" y="140">l'etichetta</text>
+  </g>
+
+  <!-- the loop (repeats for every reader) -->
+  <g font-size="15" text-anchor="middle" fill="#0b3d6b">
+    <rect x="400" y="90" width="160" height="70" rx="10" fill="#e7f1fb" stroke="#1c7ed6" stroke-width="2"/>
+    <text x="480" y="120">Qualcuno</text><text x="480" y="140">lo trova</text>
+
+    <rect x="590" y="90" width="160" height="70" rx="10" fill="#e7f1fb" stroke="#1c7ed6" stroke-width="2"/>
+    <text x="670" y="120">Lo registra</text><text x="670" y="140">(città + nota)</text>
+
+    <rect x="780" y="90" width="160" height="70" rx="10" fill="#e7f1fb" stroke="#1c7ed6" stroke-width="2"/>
+    <text x="860" y="120">Il proprietario</text><text x="860" y="140">lo vede in mappa</text>
+  </g>
+
+  <!-- forward arrows -->
+  <g stroke="#555" stroke-width="2" fill="none" marker-end="url(#arrow)">
+    <line x1="180" y1="125" x2="208" y2="125"/>
+    <line x1="370" y1="125" x2="398" y2="125"/>
+    <line x1="560" y1="125" x2="588" y2="125"/>
+    <line x1="750" y1="125" x2="778" y2="125"/>
+  </g>
+
+  <!-- email that brings the owner back -->
+  <g font-size="13" text-anchor="middle" fill="#555">
+    <path d="M670 90 C 690 45, 840 45, 860 88" stroke="#e8590c" stroke-width="2" fill="none" stroke-dasharray="5 4" marker-end="url(#arrow-orange)"/>
+    <text x="765" y="38" fill="#e8590c" font-weight="600">Email "Il tuo libro si è mosso!"</text>
+  </g>
+
+  <!-- the loop repeats -->
+  <path d="M860 160 V 212 H 480 V 162" stroke="#1c7ed6" stroke-width="2" fill="none" marker-end="url(#arrow-blue)"/>
+  <text x="670" y="238" font-size="13" text-anchor="middle" fill="#1c7ed6" font-weight="600">rilasciato di nuovo: il ciclo riparte con il prossimo lettore</text>
+
+  <!-- legend -->
+  <g font-size="12" fill="#666">
+    <rect x="20" y="20" width="14" height="14" rx="3" fill="#f1f3f5" stroke="#adb5bd"/>
+    <text x="40" y="32">una volta per libro</text>
+    <rect x="185" y="20" width="14" height="14" rx="3" fill="#e7f1fb" stroke="#1c7ed6"/>
+    <text x="205" y="32">core loop</text>
+  </g>
+</svg>

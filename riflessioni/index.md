@@ -75,7 +75,7 @@ gli esperimenti e i ripensamenti.
 <div class="devlog-project">
 
   <p class="eyebrow">
-    Progetto personale · In inglese
+    Progetto personale
   </p>
 
   <h3>BookTrail</h3>
