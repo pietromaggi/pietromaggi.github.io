@@ -6,9 +6,9 @@ title: Informativa privacy
 
 # Informativa sul trattamento dei dati personali
 
-*Ultimo aggiornamento: 01/12/2026*
+*Ultimo aggiornamento: 10/12/2026*
 
-Questa informativa descrive come vengono trattati i dati personali di chi visita il sito `pietromaggi.dev` e di chi si iscrive attraverso la pagina di iscrizione a `pages.pietromaggi.dev`, ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 (GDPR).
+Questa informativa descrive come vengono trattati i dati personali di chi visita il sito `pietromaggi.dev`, di chi mi scrive via email e di chi si iscrive attraverso la pagina di iscrizione a `pages.pietromaggi.dev`, ai sensi degli articoli 13 e 14 del Regolamento (UE) 2016/679 (GDPR).
 
 ---
 
@@ -32,6 +32,7 @@ Non è stato nominato un Responsabile della Protezione dei Dati (DPO), non essen
 **Dati che fornisci direttamente**
 
 - Indirizzo email (obbligatorio per ricevere la guida)
+- Se mi scrivi via email (ad esempio dalla pagina Contatti): il tuo indirizzo email, il nome con cui scrivi, il contenuto del messaggio e degli eventuali allegati, e quanto scegli di comunicarmi nella corrispondenza successiva
 
 **Dati raccolti automaticamente**
 
@@ -86,6 +87,14 @@ Questo trattamento è necessario: senza il tuo indirizzo email non posso inviart
 
 **Base giuridica:** la tua richiesta, espressa cliccando il pulsante che carica i commenti e, se commenti, l'accesso con il tuo account GitHub (art. 6.1.b GDPR). Il tuo account GitHub è regolato dai termini e dall'informativa di GitHub, che per quei dati opera come titolare autonomo.
 
+### f) Rispondere ai tuoi messaggi
+
+**Finalità:** leggere e rispondere ai messaggi che mi invii via email, valutare con te un'eventuale collaborazione e, se richiesto, predisporre una proposta.
+
+**Base giuridica:** l'esecuzione di misure precontrattuali adottate su tua richiesta (art. 6.1.b GDPR) quando mi scrivi per una possibile collaborazione; negli altri casi, il mio legittimo interesse a rispondere a chi mi contatta (art. 6.1.f GDPR).
+
+Il conferimento dei dati è facoltativo, ma senza un indirizzo email non posso risponderti.
+
 Non svolgo attività di profilazione individuale né processi decisionali automatizzati che producano effetti giuridici nei tuoi confronti.
 
 ---
@@ -99,6 +108,10 @@ Per ospitare il sito `pietromaggi.dev` utilizzo:
 GitHub ospita anche i commenti al dev log, salvati come GitHub Discussions nel repository del sito.
 
 Per mostrare i commenti nelle pagine utilizzo **giscus** (`https://giscus.app`), un progetto open source che collega le pagine alle GitHub Discussions. giscus.app si carica solo se clicchi il pulsante dei commenti; secondo quanto dichiara il progetto, non traccia i visitatori e non usa cookie.
+
+Per ricevere e gestire la posta indirizzata a pietro.maggi@gmail.com utilizzo:
+
+**Google** (Google Ireland Limited), Gordon House, Barrow Street, Dublino 4, Irlanda — fornitore del servizio di posta Gmail, presso il quale sono conservati i messaggi che mi invii. Google tratta questi dati secondo la propria informativa: `https://policies.google.com/privacy`
 
 Per gestire la lista di iscritti e l'invio delle email utilizzo:
 
@@ -116,6 +129,8 @@ Per Kit, il trasferimento avviene in presenza di garanzie adeguate ai sensi del 
 
 Per GitHub, il trasferimento avviene sulla base della certificazione del fornitore al EU-U.S. Data Privacy Framework, verificabile allo stesso indirizzo.
 
+Per Google, i messaggi email possono essere trattati anche negli Stati Uniti, presso Google LLC, certificata al EU-U.S. Data Privacy Framework (verificabile allo stesso indirizzo), e sulla base delle garanzie indicate nell'informativa di Google.
+
 Puoi richiedermi copia delle garanzie applicate scrivendo all'indirizzo indicato al punto 1.
 
 ---
@@ -125,6 +140,7 @@ Puoi richiedermi copia delle garanzie applicate scrivendo all'indirizzo indicato
 - **Se non confermi l'indirizzo email:** i dati sono cancellati entro 30 giorni.
 - **Se ti iscrivi e non presti il consenso alle comunicazioni:** conservo l'indirizzo email e la registrazione della scelta per 12 mesi, al solo fine di dimostrare la correttezza del trattamento e di non ricontattarti.
 - **Se presti il consenso:** conservo i dati fino alla revoca del consenso o alla tua disiscrizione, e per i 24 mesi successivi la sola prova della revoca, per poter dimostrare di aver dato seguito alla tua richiesta.
+- **Messaggi email:** conservati per il tempo necessario a gestire la tua richiesta e cancellati entro 24 mesi dall'ultimo scambio. Se ne nasce una collaborazione, la corrispondenza relativa è conservata per la durata del rapporto e, successivamente, per il tempo previsto dagli obblighi civilistici e fiscali (fino a 10 anni).
 - **Dati di apertura e click:** conservati dal fornitore per la durata del rapporto e cancellati insieme al profilo dell'iscritto.
 - **Dati di navigazione del sito:** conservati da GitHub nei propri log tecnici per il periodo necessario alle finalità di sicurezza, come indicato nell'informativa del fornitore; io non vi ho accesso.
 

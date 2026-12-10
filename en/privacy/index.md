@@ -6,11 +6,11 @@ title: Privacy notice
 
 # Privacy notice
 
-*Last updated: 01/12/2026*
+*Last updated: 10/12/2026*
 
 *This is a translation provided for convenience. In case of any discrepancy, the [Italian version]({{ '/privacy/' | relative_url }}) prevails.*
 
-This notice describes how the personal data of visitors to the site `pietromaggi.dev` and of those who subscribe through the sign-up page at `pages.pietromaggi.dev` are processed, pursuant to Articles 13 and 14 of Regulation (EU) 2016/679 (GDPR).
+This notice describes how the personal data of visitors to the site `pietromaggi.dev`, of those who write to me by email and of those who subscribe through the sign-up page at `pages.pietromaggi.dev` are processed, pursuant to Articles 13 and 14 of Regulation (EU) 2016/679 (GDPR).
 
 ---
 
@@ -34,6 +34,7 @@ No Data Protection Officer (DPO) has been appointed, as the legal requirements f
 **Data you provide directly**
 
 - Email address (required to receive the guide)
+- If you write to me by email (for example from the Contact page): your email address, the name you write under, the content of your message and of any attachments, and whatever you choose to share in later correspondence
 
 **Data collected automatically**
 
@@ -88,6 +89,14 @@ This processing is necessary: without your email address I cannot send you the g
 
 **Legal basis:** your request, expressed by clicking the button that loads the comments and, if you comment, by signing in with your GitHub account (Art. 6.1.b GDPR). Your GitHub account is governed by GitHub's terms and privacy statement; GitHub acts as an independent controller for that data.
 
+### f) Replying to your messages
+
+**Purpose:** reading and replying to the messages you send me by email, discussing a possible collaboration with you and, if requested, preparing a proposal.
+
+**Legal basis:** performance of pre-contractual measures taken at your request (Art. 6.1.b GDPR) when you write to me about a possible collaboration; in other cases, my legitimate interest in replying to people who contact me (Art. 6.1.f GDPR).
+
+Providing your data is optional, but without an email address I cannot reply to you.
+
 I do not carry out individual profiling or automated decision-making that produces legal effects concerning you.
 
 ---
@@ -101,6 +110,10 @@ To host the site `pietromaggi.dev` I use:
 GitHub also hosts the dev log comments, stored as GitHub Discussions in the site's repository.
 
 To show comments on the pages I use **giscus** (`https://giscus.app`), an open-source project that connects pages to GitHub Discussions. giscus.app loads only if you click the comments button; according to the project, it does not track visitors and uses no cookies.
+
+To receive and manage email sent to pietro.maggi@gmail.com I use:
+
+**Google** (Google Ireland Limited), Gordon House, Barrow Street, Dublin 4, Ireland — provider of the Gmail email service, where the messages you send me are stored. Google processes this data in accordance with its own privacy policy: `https://policies.google.com/privacy`
 
 To manage the subscriber list and send emails I use:
 
@@ -118,6 +131,8 @@ For Kit, the transfer takes place under appropriate safeguards pursuant to Chapt
 
 For GitHub, the transfer takes place on the basis of the provider's certification under the EU-U.S. Data Privacy Framework, which can be checked at the same address.
 
+For Google, email messages may also be processed in the United States by Google LLC, which is certified under the EU-U.S. Data Privacy Framework (checkable at the same address), and on the basis of the safeguards described in Google's privacy policy.
+
 You can ask me for a copy of the safeguards applied by writing to the address given in section 1.
 
 ---
@@ -127,6 +142,7 @@ You can ask me for a copy of the safeguards applied by writing to the address gi
 - **If you don't confirm your email address:** the data is deleted within 30 days.
 - **If you subscribe but don't consent to communications:** I keep your email address and the record of your choice for 12 months, solely to demonstrate that the processing was lawful and to avoid contacting you again.
 - **If you give your consent:** I keep the data until you withdraw consent or unsubscribe, and for the following 24 months only the proof of withdrawal, to be able to demonstrate that your request was acted upon.
+- **Email messages:** kept for as long as needed to handle your request and deleted within 24 months of our last exchange. If a collaboration follows, the related correspondence is kept for the duration of the relationship and afterwards for the period required by civil and tax law (up to 10 years).
 - **Open and click data:** kept by the provider for the duration of the relationship and deleted together with the subscriber profile.
 - **Site browsing data:** kept by GitHub in its technical logs for the period needed for security purposes, as stated in the provider's privacy statement; I have no access to it.
 
