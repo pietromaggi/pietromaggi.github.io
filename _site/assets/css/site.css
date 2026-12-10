@@ -6915,6 +6915,11 @@ a:focus-visible {
 .site-nav a.active {
   font-weight: 600;
 }
+.site-nav a.lang-switch {
+  padding-inline-start: var(--space-sm);
+  border-inline-start: 1px solid var(--color-border);
+  font-weight: 600;
+}
 
 /* ========================================
    Main content
@@ -7567,6 +7572,15 @@ a:focus-visible {
   .contact-availability {
     padding: 20px;
   }
+}
+/* ========================================
+   Language switch (last item of .site-nav)
+   ======================================== */
+.site-nav a.lang-switch {
+  padding-inline-start: var(--space-sm);
+  border-inline-start: 1px solid var(--color-border);
+  font-weight: 600;
+  letter-spacing: 0.05em;
 }
 
 /*# sourceMappingURL=site.css.map */

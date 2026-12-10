@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1">
+
+  <!-- Begin Jekyll SEO tag v2.9.1 -->
+<title>Designing a system that can evolve | Pietro Maggi</title>
+<meta name="generator" content="Jekyll v4.4.1" />
+<meta property="og:title" content="Designing a system that can evolve" />
+<meta property="og:locale" content="en" />
+<meta name="description" content="The context" />
+<meta name="twitter:description" property="og:description" content="The context" />
+<link rel="canonical" href="http://localhost:4000/en/experience/extensible-search/" />
+<meta property="og:url" content="http://localhost:4000/en/experience/extensible-search/" />
+<meta property="og:site_name" content="Pietro Maggi" />
+<meta property="og:type" content="article" />
+<meta property="article:published_time" content="2026-12-10T17:37:42+01:00" />
+<meta property="article:modified_time" content="2026-12-10T17:37:42+01:00" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Designing a system that can evolve" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-12-10T17:37:42+01:00","datePublished":"2026-12-10T17:37:42+01:00","description":"The context","headline":"Designing a system that can evolve","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/en/experience/extensible-search/"},"url":"http://localhost:4000/en/experience/extensible-search/"}</script>
+<!-- End Jekyll SEO tag -->
+
+
+  
+  <link rel="alternate" hreflang="en" href="http://localhost:4000/en/experience/extensible-search/">
+  <link rel="alternate" hreflang="it" href="http://localhost:4000/esperienze/ricerca-estensibile/">
+  
+
+<link rel="stylesheet"
+      href="/assets/css/style.css?v=a1ede0a712c72c9d9550c6f43c856d8ae370b996">
+
+<link rel="stylesheet"
+      href="/assets/css/site.css?v=a1ede0a712c72c9d9550c6f43c856d8ae370b996">
+
+  <!-- start custom head snippets, customize with your own _includes/head-custom.html file -->
+
+<!-- Setup Google Analytics -->
+
+
+
+<!-- You can set your favicon here -->
+<!-- link rel="shortcut icon" type="image/x-icon" href="/favicon.ico" -->
+
+<!-- end custom head snippets -->
+
+</head>
+
+<body>
+  <a class="skip-link" href="#main-content">
+    Skip to content
+  </a>
+
+  <header class="site-header">
+    <div class="site-inner">
+
+      <a class="site-brand" href="/en/">
+        <span class="site-name">Pietro Maggi</span>
+        <span class="site-role">Software engineer</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main navigation">
+
+        
+          
+        <a href="/en/"
+           >Home</a>
+        
+          
+        <a href="/en/profile/"
+           >Profile</a>
+        
+          
+        <a href="/en/services/"
+           >Services</a>
+        
+          
+        <a href="/en/experience/"
+           class="active">Experience</a>
+        
+          
+        <a href="/en/reflections/"
+           >Reflections</a>
+        
+          
+        <a href="/en/contact/"
+           >Contact</a>
+        
+
+        <a class="lang-switch"
+           href="/esperienze/ricerca-estensibile/"
+           hreflang="it" lang="it"
+           title="Versione italiana">IT</a>
+
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content"
+        class="site-inner site-main markdown-body">
+    
+
+<article class="experience-detail">
+
+  <header class="experience-header">
+    <p class="eyebrow">Architectural design</p>
+
+    <h1>Designing a system that can evolve</h1>
+
+    <div class="accent-line" aria-hidden="true"></div>
+
+    <p class="experience-summary">
+      Integrating new information sources into a search system without changing its overall architecture.
+    </p>
+  </header>
+
+  
+
+  <div class="experience-content">
+    <h2 id="the-context">The context</h2>
+
+<p>A search system had to integrate content
+from heterogeneous sources: articles, documents
+managed by a CMS and content coming
+from social networks.</p>
+
+<p>The goal was to allow new sources to be
+integrated without changing how the system
+worked as a whole.</p>
+
+<h2 id="the-design-choice">The design choice</h2>
+
+<p>I defined a common interface to represent
+the data, separating information gathering
+from indexing, search and presentation.</p>
+
+<p>Elasticsearch was used as the search
+engine, relying on its native replication
+features in a three-node production
+setup.</p>
+
+<p>The index could be updated
+through scheduled jobs, keeping incoming
+traffic under control, or on demand
+through a REST API.</p>
+
+<p>Presenting the results followed
+the same principle: a common data model
+and specific rendering for each
+type of content, handled
+by a JavaScript plugin.</p>
+
+<h2 id="the-result">The result</h2>
+
+<p>Integrating a new source required
+implementing one endpoint and one
+rendering template.</p>
+
+<p>It was enough to deploy these new components,
+without redesigning or redeploying the whole system.</p>
+
+<h2 id="the-reflection">The reflection</h2>
+
+<p>Designing for evolution doesn’t necessarily
+mean anticipating every possible
+future need.</p>
+
+<p>It means recognizing what can change,
+separating it from what stays stable
+and making change as simple as possible.</p>
+
+  </div>
+
+</article>
+
+<hr>
+
+<p>
+  <a href="/en/experience/">
+    ← All experience
+  </a>
+</p>
+
+<div class="home-actions">
+  <a class="action-secondary"
+     href="/en/contact/">
+    Let's talk
+  </a>
+</div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-inner">
+
+      <div>
+        <span>© 2026 Pietro Maggi</span>
+        <span class="footer-motto">
+          Method before technology.
+        </span>
+      </div>
+
+      <a href="/en/privacy/">
+        Privacy notice
+      </a>
+
+    </div>
+  </footer>
+</body>
+</html>
