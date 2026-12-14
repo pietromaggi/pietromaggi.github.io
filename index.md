@@ -129,8 +129,7 @@ wide: true
   </p>
 
   <p>
-    Disponibile per nuove collaborazioni
-    freelance da aprile 2027.
+    Attualmente disponibile per nuove collaborazioni.
   </p>
 
   <div class="home-actions">
